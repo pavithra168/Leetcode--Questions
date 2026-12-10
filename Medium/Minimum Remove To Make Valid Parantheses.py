@@ -1,3 +1,4 @@
+#Program to make paranthesis valid
 class Solution:
     def minRemoveToMakeValid(self, s: str) -> str:
         s=list(s)
